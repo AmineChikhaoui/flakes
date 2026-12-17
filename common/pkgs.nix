@@ -19,7 +19,6 @@
     pkgs.kubernetes-helm
     pkgs.azure-cli
     pkgs.awscli2
-    pkgs.vault
     pkgs.json2hcl
     pkgs.jinja2-cli
 
