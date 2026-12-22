@@ -37,7 +37,6 @@
     pkgs.goreleaser
 
     # Git & version control
-    pkgs.git
     pkgs.github-cli
     pkgs.glab
     pkgs.lazygit

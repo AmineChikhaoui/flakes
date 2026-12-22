@@ -38,6 +38,13 @@ in
 
   programs.git = {
     enable = true;
+    package = pkgs.git.overrideAttrs rec {
+      version = "2.98.0";
+      src = pkgs.fetchurl {
+        url = "https://www.kernel.org/pub/software/scm/git/git-${version}.tar.xz";
+        hash = "sha256-5H2KJ7CTp/HDu33QsRr5qfGHsUtiNJAz9F5+PHrRVyU=";
+      };
+    };
     settings = {
       user.name = "Amine Chikhaoui";
       user.email = lib.mkDefault "amine@chikhaoui.org";
@@ -53,6 +60,7 @@ in
       };
       feature.manyFiles = true;
       init.defaultBranch = "main";
+      transfer.connectivityCheck = "auto";
     };
     lfs.enable = true;
     ignores = [ ".direnv" "result" ];
